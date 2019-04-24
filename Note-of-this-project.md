@@ -1,0 +1,1 @@
+1.download lombok plugin, and use @Data in front of the class name. then you don't need to write getter and setter function
